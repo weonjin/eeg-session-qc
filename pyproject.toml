@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-session-qc"
+version = "0.1.0"
+description = "Dependency-free quality-control reports for multi-channel EEG CSV recordings"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Weonjin Yu" }]
+keywords = ["eeg", "quality-control", "neuroscience", "signal-processing"]
+
+[project.scripts]
+eeg-session-qc = "eeg_session_qc.cli:main"
+
+[tool.setuptools]
+packages = ["eeg_session_qc"]
